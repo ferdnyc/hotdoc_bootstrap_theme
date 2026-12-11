@@ -19,7 +19,7 @@
   "dependencies": {
     "anchor-js": "^3.2.2",
     "bootstrap": "^3.3.7",
-    "bootstrap-toc": "github:hotdoc/bootstrap-toc#gh-pages",
+    "bootstrap-toc": "github:garethsb/bootstrap-toc#package-json-dev-dependencies",
     "compare-versions": "~2.0.1",
     "jquery": "^3.7.1",
     "jquery-touchswipe": "^1.6.18",
